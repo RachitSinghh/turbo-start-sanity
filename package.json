@@ -26,12 +26,12 @@
     "url": "git+https://github.com/robotostudio/turbo-start-sanity.git"
   },
   "scripts": {
-    "build": "turbo run build",
-    "build:studio": "turbo run build --filter=studio",
-    "build:web": "turbo run build --filter=web",
-    "dev": "turbo run dev",
-    "dev:studio": "turbo run dev --filter=studio",
-    "dev:web": "turbo run dev --filter=web",
+    "build": "node init && turbo run build",
+    "build:studio": "node init && turbo run build --filter=studio",
+    "build:web": "node init && turbo run build --filter=web",
+    "dev": "node init && turbo run dev",
+    "dev:studio": "node init && turbo run dev --filter=studio",
+    "dev:web": "node init && turbo run dev --filter=web",
     "lint": "turbo run lint",
     "format": "turbo run format",
     "format:check": "turbo run format:check",

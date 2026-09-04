@@ -6,8 +6,6 @@ node_modules
 .pnp.js
 
 # Local env files
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -42,9 +40,8 @@ npm-debug.log*
 # Claude
 .claude/settings.local.json
 # shelve-managed-block
-.env
-.env.*
 !.env.template
 !.env.example
 .shelve/
 # end shelve-managed-block
+config.bat
